@@ -2,9 +2,8 @@ import { motion, useReducedMotion } from 'framer-motion'
 import { ArrowRight } from 'lucide-react'
 import { business, primaryWhatsApp } from '../data/site'
 
-// Swappable placeholder — replace with your own destination-wedding photography.
-const HERO_IMAGE =
-  'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=2400&q=80'
+// Destination-wedding hero photography (served from /public/images).
+const HERO_IMAGE = '/images/hero.jpg'
 
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1]
 
@@ -25,14 +24,14 @@ export function Hero() {
       id="top"
       className="relative flex min-h-[100svh] items-center overflow-hidden bg-sage-900"
     >
-      {/* Background image with a gentle one-time settle zoom. */}
-      <motion.div
+      {/* Fixed-attachment background: the image stays pinned to the viewport while
+          the page scrolls up over it — a clear parallax as you scroll down. Falls
+          back to a normal scrolling background on touch devices (bg-fixed is
+          unreliable on iOS) and when reduced motion is preferred. */}
+      <div
         aria-hidden="true"
-        className="absolute inset-0 bg-cover bg-center"
+        className={`absolute inset-0 bg-cover bg-center ${reduceMotion ? '' : 'md:bg-fixed'}`}
         style={{ backgroundImage: `url(${HERO_IMAGE})` }}
-        initial={{ scale: reduceMotion ? 1 : 1.12 }}
-        animate={{ scale: 1 }}
-        transition={{ duration: reduceMotion ? 0 : 2.6, ease: EASE }}
       />
       {/* Legibility overlays. */}
       <div

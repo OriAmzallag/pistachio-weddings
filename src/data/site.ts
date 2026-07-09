@@ -15,7 +15,7 @@ export const business = {
   legalName: 'Pistachio Weddings LLC',
   tagline: 'Boutique Destination Weddings in Greece, Italy & Cyprus',
   address: '1317 EdgeWater Drive Unit 4559, Orlando, Florida, 32804',
-  email: 'info@pistachioweddings.com',
+  email: 'admin@pistachioweddings.com',
   phones: [
     { label: '+972 50-881-7006', tel: '+972508817006', whatsapp: 'https://wa.me/972508817006' },
     { label: '+972 54-774-4622', tel: '+972547744622' },
@@ -70,20 +70,17 @@ export const destinations: Destination[] = [
   {
     name: 'Greece',
     blurb: 'Whitewashed villages, Aegean sunsets and intimate island venues.',
-    image:
-      'https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=80',
+    image: '/images/greece.jpg',
   },
   {
     name: 'Italy',
     blurb: 'Timeless coastlines, sun-drenched terraces and effortless romance.',
-    image:
-      'https://images.unsplash.com/photo-1534445867742-43195f401b6c?auto=format&fit=crop&w=1200&q=80',
+    image: '/images/italy.jpg',
   },
   {
     name: 'Cyprus',
     blurb: 'Golden beaches, warm Mediterranean light and exclusive retreats.',
-    image:
-      'https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=1200&q=80',
+    image: '/images/cyprus.jpg',
   },
 ]
 
@@ -202,7 +199,7 @@ export const policies: Record<'terms' | 'privacy' | 'refund', Policy> = {
       {
         heading: 'Contact',
         body: [
-          'Questions about these Terms can be sent to info@pistachioweddings.com or to Pistachio Weddings LLC, 1317 EdgeWater Drive Unit 4559, Orlando, Florida, 32804.',
+          'Questions about these Terms can be sent to admin@pistachioweddings.com or to Pistachio Weddings LLC, 1317 EdgeWater Drive Unit 4559, Orlando, Florida, 32804.',
         ],
       },
     ],
@@ -241,7 +238,7 @@ export const policies: Record<'terms' | 'privacy' | 'refund', Policy> = {
       {
         heading: 'Data Retention & Your Rights',
         body: [
-          'We retain your information only for as long as necessary to provide our services and comply with the law. You may request access to, correction of, or deletion of your personal data at any time by emailing info@pistachioweddings.com.',
+          'We retain your information only for as long as necessary to provide our services and comply with the law. You may request access to, correction of, or deletion of your personal data at any time by emailing admin@pistachioweddings.com.',
         ],
       },
     ],

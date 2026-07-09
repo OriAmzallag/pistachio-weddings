@@ -1,9 +1,8 @@
 import { Reveal } from './Reveal'
 import { story } from '../data/site'
 
-// Swappable placeholder portrait of the founders.
-const STORY_IMAGE =
-  'https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=1200&q=80'
+// Portrait of the founders (served from /public/images).
+const STORY_IMAGE = '/images/our-story.jpg'
 
 export function OurStory() {
   return (

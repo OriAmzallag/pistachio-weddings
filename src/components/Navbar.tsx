@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
-import { Instagram, Facebook, Linkedin } from 'lucide-react'
+import { Instagram, Facebook, Linkedin, Mail } from 'lucide-react'
 import { business, primaryWhatsApp } from '../data/site'
+import { EmailLink } from './EmailLink'
 
 const socialLinks = [
   { href: business.socials.instagram, label: 'Pistachio Weddings on Instagram', Icon: Instagram },
@@ -61,6 +62,14 @@ export function Navbar() {
           >
             Plan Your Wedding
           </a>
+          <EmailLink
+            aria-label={`Email Pistachio Weddings at ${business.email}`}
+            className={`inline-flex h-11 w-11 items-center justify-center rounded-full transition-colors duration-200 hover:text-sage-600 ${
+              onLight ? 'text-charcoal hover:bg-sage-50' : 'text-cream hover:bg-white/10'
+            }`}
+          >
+            <Mail className="h-[1.15rem] w-[1.15rem]" strokeWidth={1.6} aria-hidden="true" />
+          </EmailLink>
           {socialLinks.map(({ href, label, Icon }) => (
             <a
               key={label}

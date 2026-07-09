@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Mail, Phone } from 'lucide-react'
 import { BrandIcon } from './icons/BrandIcons'
+import { EmailLink } from './EmailLink'
 import { LegalModal } from './LegalModal'
 import { business, policies, primaryWhatsApp } from '../data/site'
 import type { Policy } from '../data/site'
@@ -53,13 +54,10 @@ export function Footer() {
               <BrandIcon name="whatsapp" className="h-5 w-5" />
               Chat on WhatsApp
             </a>
-            <a
-              href={`mailto:${business.email}`}
-              className="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-cream/30 px-7 py-3 text-sm font-medium uppercase tracking-[0.14em] text-cream transition-colors duration-200 ease-luxe hover:border-cream/70 [touch-action:manipulation]"
-            >
+            <EmailLink className="inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-cream/30 px-7 py-3 text-sm font-medium uppercase tracking-[0.14em] text-cream transition-colors duration-200 ease-luxe hover:border-cream/70 [touch-action:manipulation]">
               <Mail className="h-4 w-4" strokeWidth={1.6} aria-hidden="true" />
               Email Us
-            </a>
+            </EmailLink>
           </div>
 
           <p className="mx-auto mt-8 max-w-xl text-[0.8rem] leading-relaxed text-cream/60">
@@ -83,6 +81,12 @@ export function Footer() {
             Boutique destination weddings in Greece, Italy &amp; Cyprus.
           </p>
           <div className="mt-6 flex items-center gap-3">
+            <EmailLink
+              aria-label={`Email Pistachio Weddings at ${business.email}`}
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-cream/5 text-cream transition-colors duration-200 hover:bg-cream/10"
+            >
+              <Mail className="h-[1.15rem] w-[1.15rem]" strokeWidth={1.6} aria-hidden="true" />
+            </EmailLink>
             {socialLinks.map((social) => (
               <a
                 key={social.name}
@@ -108,13 +112,10 @@ export function Footer() {
               <span className="block font-medium text-cream/90">{business.legalName}</span>
               {business.address}
             </p>
-            <a
-              href={`mailto:${business.email}`}
-              className="link-underline flex items-center gap-2.5 text-cream/65 hover:text-cream"
-            >
+            <EmailLink className="link-underline flex items-center gap-2.5 text-cream/65 hover:text-cream">
               <Mail className="h-4 w-4 shrink-0 text-sage-300" strokeWidth={1.6} aria-hidden="true" />
               {business.email}
-            </a>
+            </EmailLink>
             <ul className="space-y-2.5">
               {business.phones.map((phone) => (
                 <li key={phone.tel} className="flex flex-wrap items-center gap-x-3 gap-y-1">
